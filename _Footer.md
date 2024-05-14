@@ -1,1 +1,1 @@
-Copyright
+My_RPG - An {Epitech} Project
